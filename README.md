@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/amrita-coimbatore-resume-template?ref=github)
 
-![Amrita Coimbatore Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595c-360b-711b-baac-0f5104f1b73a/1796801473115.webp)
+![Amrita Coimbatore Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595c-360b-711b-baac-0f5104f1b73a/1796801473115.webp)
 
 [Download the sample PDF](amrita-coimbatore-resume-template.pdf)
 
